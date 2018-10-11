@@ -1,1 +1,2 @@
-will be the thing so stuff happens
+will be the thing so stuff happens.
+see also second chapter
